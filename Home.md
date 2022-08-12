@@ -55,7 +55,7 @@ Use in PowerShell: `winget install --id Git.Git -e --source winget`
 
 ![image](https://user-images.githubusercontent.com/99577109/184368654-ff594cee-8445-4529-8d71-a22194808531.png)
 
-ซึ่งใน Document จะประกอบด้วย _id เปรียบเสมือน Primary Key ของข้อมูล และ ประกอบด้วยข้อมูลของ Document ซึ่งหลายๆ Document จะถูกเก็บอยู่ใน Collection (เปรียบเสมือน Table) ซึ่ง MongoDB เป็นที่นิยมมากในปัจจุบันเนื่องจากใช้งานได้ง่ายและความยืดหยุ่นสูง
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ซึ่งใน Document จะประกอบด้วย _id เปรียบเสมือน Primary Key ของข้อมูล และ ประกอบด้วยข้อมูลของ Document ซึ่งหลายๆ Document จะถูกเก็บอยู่ใน Collection (เปรียบเสมือน Table) ซึ่ง MongoDB เป็นที่นิยมมากในปัจจุบันเนื่องจากใช้งานได้ง่ายและความยืดหยุ่นสูง
 
 ### วิธีติดตั้ง MongoDB
 - ไปที่ www.mongodb.com
@@ -136,12 +136,76 @@ Use in PowerShell: `winget install --id Git.Git -e --source winget`
 
 <h4>NodeJS</h4>
 
-เป็น JavaScript Runtime ที่ทำให้ JavaScript ที่ปกติเขียนอยู่บนเว็บ ในส่วนของ Front End ให้สามารถใช้งานในส่วนของ Back End หรือ server ได้ ซึ่งตัว NodeJS จะถูกเขียนด้วยภาษา JavaScript
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;เป็น JavaScript Runtime ที่ทำให้ JavaScript ที่ปกติเขียนอยู่บนเว็บ ในส่วนของ Front End ให้สามารถใช้งานในส่วนของ Back End หรือ server ได้ ซึ่งตัว NodeJS จะถูกเขียนด้วยภาษา JavaScript
+
+<h4>วิธีติดตั้ง NodeJS</h4>
+- ไปที่ nodejs.org เเล้วเลือกไปที่ Current แล้ว download
+
+![image](https://user-images.githubusercontent.com/99577109/184372012-b3a326ae-7ee1-4c47-89de-371f35a77cdb.png)
+
+- จากนั้นเปิดไฟล์ที่ download รอสักครู่แล้วกด Next
+ 
+![image](https://user-images.githubusercontent.com/99577109/184372130-288aec2c-c9f5-4264-af66-2d2139f088d9.png)
+
+- กด I accept the terms in the License Agreement แล้วกด Next
+
+![image](https://user-images.githubusercontent.com/99577109/184372169-fda241b5-96bc-441a-a4c4-edb12ba39208.png)
+
+- กด Next 
+
+![image](https://user-images.githubusercontent.com/99577109/184372239-6e65ebb8-a437-4437-b729-3c8122f018f2.png)
+
+- กด Next 
+
+![image](https://user-images.githubusercontent.com/99577109/184372300-4bccb14c-9849-4480-a4da-c75ce0ca6544.png)
+
+- กด Next 
+
+![image](https://user-images.githubusercontent.com/99577109/184372414-443ba998-c341-4830-9b12-d358a7b67179.png)
+
+- กด Install 
+
+![image](https://user-images.githubusercontent.com/99577109/184372482-3205be55-1693-412e-a6cc-a8901acdb7b1.png)
+
+- เมื่อติดตั้งเสร็จสิ้นแล้ว กด Finish
+
+![image](https://user-images.githubusercontent.com/99577109/184372510-d136cbdc-30f6-4ce6-bb1c-a173a3f5354a.png)
 
 <h4>ReactJS</h4>
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;เป็น Front End Framework ซึ่งเป็น JavaScript Library ที่ทีม Facebook เป็นคนพัฒนาขึ้นมา และเปิดให้คนทั่วไปนำมาใช้ฟรี ซึ่งเว็บไซต์ในปัจจุบันของ Facebook.com ก็ใช้ React อยู่เช่นกัน
+<h4>วิธีติดตั้งและสร้าง Project</h4>
+- เปิด Visual Studio Code แล้วไปที่ Folder ที่เราต้องการบันทึกงาน แล้วสร้าง Terminal ใหม่ขึ้นมา 
+ 
+![image](https://user-images.githubusercontent.com/99577109/184372987-7e42d5e1-6765-4f87-90bd-262def233245.png)
+
+- พิมพ์คำสั่ง npm i -g create-react-app
+
+![image](https://user-images.githubusercontent.com/99577109/184373003-7b2488f9-62f0-410e-9aac-109fa45fbbb6.png)
+
+- เมื่อ run คำสั่งเสร็จแล้ว ให้พิมพ์คำสั่ง npx create-react-app project-name เพื่อสร้าง Project
+
+![image](https://user-images.githubusercontent.com/99577109/184373024-0ece01f2-069f-4373-ba73-5dab1d62b23e.png)
+
+- จากนั้นจะได้ folder ที่ชื่อว่า project-name ที่ด้านในเป็น file project ReactJS
+ 
+![image](https://user-images.githubusercontent.com/99577109/184373063-b5a2782a-ce39-42e5-aad6-8a0465ac5fc9.png)
+
+- เมื่อต้องการทดสอบ project ให้พิมพ์คำสั่ง cd project-name ตามด้วย npm start  
+
+![image](https://user-images.githubusercontent.com/99577109/184373083-e80259ec-695e-4886-a868-5461cc0b7043.png)
+
+- จะได้หน้า Web application ของ ReactJS ขึ้นมา 
+
+![image](https://user-images.githubusercontent.com/99577109/184373110-c0fd7eca-f69a-4282-9266-3e867bb9160e.png)
+
 <h4>ExpressJS</h4>
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;เป็น Framework ที่รันอยู่บน NodeJS (ถูกสร้างมาเพื่อใช้กับ NodeJS) ซึ่ง ExpressJS จะเป็นตัวที่คอยจัดการกับ Route ให้กับเว็บไซต์ รวมถึง Middleware อื่นๆที่สามารถรันผ่าน ExpressJS ได้
+<h4>วิธีติดตั้ง ExpressJS</h4>
+- เป็น library ตัวหนึ่งภายใต้ JavaScript ดังนั้นจึงสามารถติดตั้งภายใน project reactJS ที่สร้างขึ้นได้เลย โดยพิมพ์คำสั่ง npm i --save express ที่ terminal ของ project
+
+![image](https://user-images.githubusercontent.com/99577109/184373437-5076238f-0362-4a6c-bca7-63766bff1fbd.png)
 
 <h2> Software Tools and Library </h2>
 - Visual Studio Code
