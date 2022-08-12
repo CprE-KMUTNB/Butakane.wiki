@@ -7,10 +7,11 @@
 <h2> Cloud for App Deployment </h2>
 <h2> Development Framework  </h2>
 <h3> MERN STACK </h3>
-<h5>MongoDB</h5>
-<h5>ExpressJS</h5>
-<h5>ReactJS</h5>
+<h4>MongoDB</h4>
+<h4>ExpressJS</h4>
+<h4>ReactJS</h4>
 <p> ldosadkaisdjmaosikfioadsfiodksfvds </p>
-<h5>NodeJS</h5>
+fdasafsadlofladskflasfasfas
+<h4>NodeJS</h4>
 <h2> Software Tools and Library </h2>
 - Visual Studio Code
