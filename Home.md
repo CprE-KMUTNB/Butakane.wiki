@@ -6,7 +6,8 @@
 
 <h2> Cloud for App Deployment </h2>
 <h3>Github</h3>
-![image](https://user-images.githubusercontent.com/99577123/184364297-f2334a9f-1a14-4d87-a540-c35e4bb7dacf.png)
+![image](https://user-images.githubusercontent.com/99577123/184364545-34503f80-4e33-48f2-bcd6-1726229dc012.png)
+
 
 <h2> Development Framework  </h2>
 <h3> MERN STACK </h3>
