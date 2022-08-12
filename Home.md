@@ -57,7 +57,7 @@ Use in PowerShell: `winget install --id Git.Git -e --source winget`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ซึ่งใน Document จะประกอบด้วย _id เปรียบเสมือน Primary Key ของข้อมูล และ ประกอบด้วยข้อมูลของ Document ซึ่งหลายๆ Document จะถูกเก็บอยู่ใน Collection (เปรียบเสมือน Table) ซึ่ง MongoDB เป็นที่นิยมมากในปัจจุบันเนื่องจากใช้งานได้ง่ายและความยืดหยุ่นสูง
 
-### วิธีติดตั้ง MongoDB
+<h4>วิธีติดตั้ง MongoDB</h4>
 - ไปที่ www.mongodb.com
 
 ![image](https://user-images.githubusercontent.com/99577109/184369345-da52462a-faef-4a77-8a50-2fa0b382ea41.png)
