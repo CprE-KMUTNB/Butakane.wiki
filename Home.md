@@ -134,9 +134,14 @@ Use in PowerShell: `winget install --id Git.Git -e --source winget`
 
 ![image](https://user-images.githubusercontent.com/99577109/184370128-47ca7f81-5934-4870-9e3d-b18a9e84e672.png)
 
+<h4>NodeJS</h4>
+
+เป็น JavaScript Runtime ที่ทำให้ JavaScript ที่ปกติเขียนอยู่บนเว็บ ในส่วนของ Front End ให้สามารถใช้งานในส่วนของ Back End หรือ server ได้ ซึ่งตัว NodeJS จะถูกเขียนด้วยภาษา JavaScript
+
+<h4>ReactJS</h4>
 
 <h4>ExpressJS</h4>
-<h4>ReactJS</h4>
-<h4>NodeJS</h4>
+
+
 <h2> Software Tools and Library </h2>
 - Visual Studio Code
