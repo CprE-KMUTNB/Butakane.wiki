@@ -1,5 +1,5 @@
 Welcome to the Butakane wiki!
 
-![neko_dontdo](https://user-images.githubusercontent.com/99577123/184342864-abc94f30-7e90-49ff-a151-de8160535326.png)
+![neko_tsukareta1](https://user-images.githubusercontent.com/99577123/184343150-af565533-eac3-4c82-aace-1da97265e9e9.png)
 
 <h1>This is header</h1>
