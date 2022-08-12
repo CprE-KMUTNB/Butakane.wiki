@@ -27,6 +27,7 @@ Use in CMD : `winget install --id Git.Git -e --source winget`
 ### วิธีสมัครใช้งาน Heroku
 - ไปที่ [www.heroku.com](http://www.heroku.com/) แล้วกด sign up
 
+![image](https://user-images.githubusercontent.com/99577109/184367518-a5bcfe19-bd4e-4917-b655-fcbb7d472f2d.png)
 
 
 <h2> Development Framework  </h2>
