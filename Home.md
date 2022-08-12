@@ -4,7 +4,6 @@
 
 <h2> Source Code depository or Source Code Control </h2>
 
-<h2> Cloud for App Deployment </h2>
 <h3>GitHub (GitHub desktop)</h3>
 
 ![Github](https://user-images.githubusercontent.com/99577123/184364545-34503f80-4e33-48f2-bcd6-1726229dc012.png)
@@ -17,6 +16,9 @@ Download : [Click Me !](https://desktop.github.com/)
 
 
 Use in CMD : `winget install --id Git.Git -e --source winget`
+
+<h2> Cloud for App Deployment </h2>
+
 
 
 <h2> Development Framework  </h2>
