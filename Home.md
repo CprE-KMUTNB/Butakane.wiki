@@ -22,7 +22,7 @@ Use in PowerShell: `winget install --id Git.Git -e --source winget`
 <img src="https://user-images.githubusercontent.com/99577123/184366400-26fb6c2c-85b2-409c-83ed-00c2d8d78c85.png" width="300" />
 
 <h3> Heroku </h3>
-&nbsp;เป็นบริการคลาวด์แบบ Platform as a Service (Paas) ที่ให้บริการสำหรับนักพัฒนาซอฟต์แวร์ สามารถรองรับภาษาต่างๆ เช่น Java , Python , PHP ,Ruby, Go และ Node.js เป็นต้น โดยนักพัฒนาซอฟต์แวร์ใช้ Heroku ในการ deploy และจัดการแอปพลิชัน เพราะ Heroku มี Add-ons สำหรับเพิ่มเติมบริการอื่นๆ เช่น PostgreSQL, MongoDB, Redis เป็นต้น
+&nbsp;&nbsp;&nbsp;&nbsp;เป็นบริการคลาวด์แบบ Platform as a Service (Paas) ที่ให้บริการสำหรับนักพัฒนาซอฟต์แวร์ สามารถรองรับภาษาต่างๆ เช่น Java , Python , PHP ,Ruby, Go และ Node.js เป็นต้น โดยนักพัฒนาซอฟต์แวร์ใช้ Heroku ในการ deploy และจัดการแอปพลิชัน เพราะ Heroku มี Add-ons สำหรับเพิ่มเติมบริการอื่นๆ เช่น PostgreSQL, MongoDB, Redis เป็นต้น
 
 ### วิธีสมัครใช้งาน Heroku
 - ไปที่ [www.heroku.com](http://www.heroku.com/) แล้วกด sign up
