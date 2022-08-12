@@ -11,6 +11,10 @@
 
 Download : [Click Me !](https://desktop.github.com/)
 
+<h3>Git</h3>
+
+Use in CMD : `winget install --id Git.Git -e --source winget`
+
 
 <h2> Development Framework  </h2>
 <h3> MERN STACK </h3>
