@@ -10,8 +10,6 @@
 <h4>MongoDB</h4>
 <h4>ExpressJS</h4>
 <h4>ReactJS</h4>
-<p> ldosadkaisdjmaosikfioadsfiodksfvds </p>
-fdasafsadlofladskflasfasfas
 <h4>NodeJS</h4>
 <h2> Software Tools and Library </h2>
 - Visual Studio Code
