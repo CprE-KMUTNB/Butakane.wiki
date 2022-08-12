@@ -24,6 +24,10 @@ Use in CMD : `winget install --id Git.Git -e --source winget`
 <h3> Heroku </h3>
       เป็นบริการคลาวด์แบบ Platform as a Service (Paas) ที่ให้บริการสำหรับนักพัฒนาซอฟต์แวร์ สามารถรองรับภาษาต่างๆ เช่น Java , Python , PHP ,Ruby, Go และ Node.js เป็นต้น โดยนักพัฒนาซอฟต์แวร์ใช้ Heroku ในการ deploy และจัดการแอปพลิชัน เพราะ Heroku มี Add-ons สำหรับเพิ่มเติมบริการอื่นๆ เช่น PostgreSQL, MongoDB, Redis เป็นต้น
 
+### วิธีสมัครใช้งาน Heroku
+- ไปที่ [www.heroku.com](http://www.heroku.com/) แล้วกด sign up
+
+
 
 <h2> Development Framework  </h2>
 <h3> MERN STACK </h3>
